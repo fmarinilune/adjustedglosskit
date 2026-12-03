@@ -18,13 +18,6 @@ void average_values() {
     (void)average;
 }
 
-void merge_text() {
-    std::string a = "quiet";
-    std::string b = "stone";
-    std::string joined = a + "_" + b;
-    (void)joined;
-}
-
 void max_of_two() {
     int a = 33, b = 57;
     int m = (a > b) ? a : b;
@@ -32,17 +25,18 @@ void max_of_two() {
 }
 
 extern "C" int mellow_signal();
-extern "C" void still_compass();
-extern "C" void cobalt_thorn();
-extern "C" void radiant_willow();
+extern "C" void radiant_canyon();
+extern "C" void swift_thicket();
+extern "C" void subtle_prism();
+extern "C" void subtle_spruce();
 
 int main() {
     digit_sum();
     average_values();
-    merge_text();
     max_of_two();
-    still_compass();
-    cobalt_thorn();
-    radiant_willow();
+    radiant_canyon();
+    swift_thicket();
+    subtle_prism();
+    subtle_spruce();
     return mellow_signal();
 }
